@@ -1,0 +1,5 @@
+.zephire/
+ext/
+modules/
+build/
+compile-errors.log
